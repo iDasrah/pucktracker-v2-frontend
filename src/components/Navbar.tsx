@@ -18,10 +18,16 @@ export const Navbar = () => {
                         </li>
                     </ul>
                 </div>
-                <Link className="hidden text-primary hover:text-secondary transition-colors duration-200 md:flex md:text-3xl md:font-bold" to='/'>pucktracker.</Link>
+                <Link
+                    className="hidden text-primary hover:text-secondary transition-colors duration-200 md:flex md:text-3xl md:font-bold"
+                    to='/'>
+                    pucktracker<span className="text-accent">.</span>
+                </Link>
             </div>
             <div className="navbar-center">
-                <Link className="text-3xl text-primary font-bold md:hidden" to='/'>pucktracker.</Link>
+                <Link className="text-3xl text-primary font-bold md:hidden" to='/'>pucktracker
+                    <span className="text-accent">.</span>
+                </Link>
             </div>
             <div className="navbar-end">
                 <ul className="hidden md:flex md:menu md:menu-horizontal">

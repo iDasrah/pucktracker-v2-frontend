@@ -1,5 +1,6 @@
 import type {Game} from "#/types.ts";
 import {Link} from "@tanstack/react-router";
+import {format} from "date-fns";
 
 export type GameItemProps = {
     game: Game
@@ -17,6 +18,7 @@ export const GameItem = ({ game }: GameItemProps) => {
                     <p className="text-xl">{game.homeTeam.fullName}</p>
                     <p className="text-2xl">VS</p>
                     <p className="text-xl">{game.awayTeam.fullName}</p>
+                    <p>Début : {format(game.startTimeUTC, "HH:mm")}</p>
                 </div>
             </div>
         </Link>
