@@ -3,7 +3,7 @@ import {Menu} from "lucide-react";
 
 export const Navbar = () => {
     return (
-        <nav className="navbar bg-base-200">
+        <nav className="navbar bg-base-100 md:px-4">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost md:hidden">
@@ -18,10 +18,10 @@ export const Navbar = () => {
                         </li>
                     </ul>
                 </div>
-                <Link className="hidden md:flex md:text-3xl md:font-bold" to='/'>pucktracker.</Link>
+                <Link className="hidden text-primary hover:text-secondary transition-colors duration-200 md:flex md:text-3xl md:font-bold" to='/'>pucktracker.</Link>
             </div>
             <div className="navbar-center">
-                <Link className="text-3xl font-bold md:hidden" to='/'>pucktracker.</Link>
+                <Link className="text-3xl text-primary font-bold md:hidden" to='/'>pucktracker.</Link>
             </div>
             <div className="navbar-end">
                 <ul className="hidden md:flex md:menu md:menu-horizontal">

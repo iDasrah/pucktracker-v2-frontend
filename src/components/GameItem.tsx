@@ -8,7 +8,7 @@ export type GameItemProps = {
 export const GameItem = ({ game }: GameItemProps) => {
     return (
         <Link to='/games/$gameId' params={{gameId: game.id.toString()}}>
-            <div className="card bg-base-200 rounded-box p-2">
+            <div className="card bg-base-100 rounded-box p-2 hover:bg-base-200 card-border">
                 <h3 className="card-title">
                     <img className="w-32" src={game.homeTeam.logo}  alt={game.homeTeam.fullName}/>
                     <img className="w-32" src={game.awayTeam.logo}  alt={game.awayTeam.fullName}/>
