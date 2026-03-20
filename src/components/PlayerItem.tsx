@@ -7,7 +7,7 @@ type PlayerItemProps = {
 }
 
 export const PlayerItem = ({ player }: PlayerItemProps) => {
-    const { data: stats, isLoading, error } = useQuery({
+    const { data: stats, isLoading } = useQuery({
         queryKey: ['playerStats', player.id],
         queryFn: async () => getPlayerStats(player.id)
     });
@@ -23,6 +23,7 @@ export const PlayerItem = ({ player }: PlayerItemProps) => {
             <p>{stats?.last5GamesGoals} G</p>
             <p>{stats?.last5GamesAssists} A</p>
             <p>{stats?.last5GamesPoints} P</p>
+            <p>{player.position.toLowerCase()}</p>
         </li>
     )
 }
